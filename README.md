@@ -2,7 +2,7 @@
 
 WeEducate is an original, local-first AI learning companion. It takes a topic, learning goal, starting level, and weekly time budget; creates a structured course; then offers a lesson-aware tutor chat.
 
-It is inspired by the *product idea* of [EduGPT](https://github.com/hqanhh/EduGPT), but it is a fresh implementation: new architecture, interface, names, prompts, and source code. Do not copy another project’s branding, code, assets, or license text into a commercial project without checking its license.
+
 
 ## What works in this starter
 
